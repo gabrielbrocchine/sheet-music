@@ -6,7 +6,7 @@ main{max-width:980px;margin:0 auto;padding:20px}h1{font-size:1.9rem;line-height:
 .cartao{background:var(--cartao);border:1px solid var(--borda);border-radius:8px;padding:14px}
 .cartao h3{margin:.1em 0 .3em;font-size:1.1rem}.dados{font-size:.9rem;color:#4a5568;margin:.2em 0 .8em}
 .botao{display:inline-block;padding:7px 12px;border-radius:5px;background:var(--acao);color:#fff;text-decoration:none;font-size:.92rem;margin:2px 4px 2px 0}
-.botao.smd{background:var(--acao2)}.botao.mn{background:#2e6b4f}.topo{display:flex;gap:22px;flex-wrap:wrap;align-items:flex-start}
+.botao.smd{background:var(--acao2)}.botao.mn{background:#2e6b4f}.botao.se{background:#6a4a8c}.topo{display:flex;gap:22px;flex-wrap:wrap;align-items:flex-start}
 .topo .texto{flex:1 1 360px}.previa{max-width:320px;border:1px solid var(--borda);background:#fff}
 .video{position:relative;display:block;max-width:480px}.video img{width:100%;border-radius:6px}
 .video span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:rgba(0,0,0,.7);color:#fff;padding:8px 16px;border-radius:6px}
