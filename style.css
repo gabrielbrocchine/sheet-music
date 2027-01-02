@@ -18,7 +18,7 @@ header{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between}he
 #play .sub{margin:0 0 18px}#play .cartao{margin:0 0 14px}#play h2{font-size:1.15rem;margin:0 0 8px}#play p{margin:0 0 10px}#play .cartao>:last-child{margin-bottom:0}
 #play .toca{display:flex;align-items:center;gap:11px;margin:6px 0 10px}#play .play{width:46px;height:46px;border:0;border-radius:50%;background:var(--acao);flex:none;cursor:pointer;position:relative}
 #play .play:before{content:"";position:absolute;left:18px;top:14px;border-left:14px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent}
-#play .play.toca-agora:before{left:16px;top:15px;width:14px;height:16px;border:solid #fff;border-width:0 5px}
+#play .play.toca-agora:before{left:15px;top:15px;width:6px;height:16px;border:solid #fff;border-width:0 5px}
 #play input[type=range]{flex:1;min-width:0;height:28px;accent-color:var(--acao)}#play .t{font-size:.85rem;color:#4a5568;white-space:nowrap}
 #play .vel{display:flex;gap:7px;margin-bottom:10px}#play .vel button{flex:1;border:1px solid var(--borda);border-radius:6px;padding:8px 0;font:inherit;font-size:.92rem;background:#fff;color:var(--tinta);cursor:pointer}
 #play .vel button[aria-pressed=true]{background:var(--tinta);color:#fff;border-color:var(--tinta)}#play .faixa+.faixa{border-top:1px solid var(--borda);padding-top:12px}
