@@ -1,0 +1,23 @@
+{
+ "codigo": "pd-0089-fl-cl-easy",
+ "sku": "PD-0089_Fl-Cl_Easy",
+ "marca": "031f40cd04c7",
+ "faixas": [
+  {
+   "arquivo": "pd-0089-fl-cl-easy-1.mp3",
+   "toca": "Flute",
+   "ouve": "Clarinet",
+   "segundos": 93.0,
+   "contagem": 0,
+   "introducao": 2
+  },
+  {
+   "arquivo": "pd-0089-fl-cl-easy-2.mp3",
+   "toca": "Clarinet",
+   "ouve": "Flute",
+   "segundos": 96.1,
+   "contagem": 4,
+   "introducao": 0
+  }
+ ]
+}
