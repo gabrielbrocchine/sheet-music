@@ -1,3 +1,4 @@
 User-agent: *
 Disallow: /s/
+Disallow: /audio/
 Sitemap: https://gabrielbrocchine.github.io/sheet-music/sitemap.xml
